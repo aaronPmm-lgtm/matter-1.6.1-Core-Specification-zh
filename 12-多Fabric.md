@@ -275,7 +275,7 @@ Fabric Synchronization 特性支持在无需用户对每个设备逐一干预的
 
 下图展示了两个生态系统/控制器在完成单次设置序列后如何进行通信。
 
-![图 112. 两个已同步 Fabric 的示例（Example of two synchronized fabrics）；图 113. 支持 Fabric Synchronization 的设备组成（Composition of a device supporting Fabric Synchronization）](figures/figure-112-113.png)
+![图 112. 两个已同步 Fabric 的示例（Example of two synchronized fabrics）](figures/figure-112.png)
 
 > **译注**：提取的插图文件 `figures/figure-112-113.png` 同时包含原书的图 112（上，对应第 12.6.1 节）和图 113（下，对应第 12.6.3 节），且图 112 顶部边缘在原提取图中略有裁切。
 
@@ -289,7 +289,7 @@ Fabric Synchronization 特性支持在无需用户对每个设备逐一干预的
 
 当 `Aggregator` 满足 `FabricSynchronization` 条件，或者一个或多个 `Bridged Node` 满足 `FabricSynchronizedNode` 条件时，即存在 Fabric Synchronization。（参见 Device Library 中的 `Aggregator` 和 `Bridged Node`。）
 
-*图 113（支持 Fabric Synchronization 的设备组成，Composition of a device supporting Fabric Synchronization）见上文 `figures/figure-112-113.png` 下半部分。*
+![图 113. 支持 Fabric Synchronization 的设备组成（Composition of a device supporting Fabric Synchronization）](figures/figure-113.png)
 
 支持 Fabric Synchronization 的 `Aggregator` **必须**由以下组件组成。
 
@@ -402,8 +402,6 @@ Fabric Synchronizing Administrator 的每个客户端生态系统（每个生态
 
 ![图 114. Fabric Synchronization 设置——起始条件示例（Fabric Synchronization Setup - Example Starting Condition）](figures/figure-114.png)
 
-> **译注**：原提取图 `figures/figure-114.png` 顶部边缘略有裁切。
-
 #### 12.6.8.4. 在两个生态系统之间启用 Fabric Synchronization（Enabling Fabric Synchronization Between Two Ecosystems）
 
 **用户操作摘要（资料性，User Action Summary (Informational)）**
@@ -429,9 +427,7 @@ Fabric Synchronizing Administrator 的每个客户端生态系统（每个生态
 
 配网方**可以**发现该待配网方设备，并在用户采取进一步操作之前向用户提供通知。
 
-![图 115. Fabric Synchronization 设置——已建立配网方关系；图 116. Fabric Synchronization 设置——前向配网完成](figures/figure-115-116.png)
-
-> **译注**：提取的插图文件 `figures/figure-115-116.png` 同时包含原书的图 115（上，对应“发现”步骤之后）和图 116（下，对应“前向配网”步骤之后），且图 115 顶部边缘在原提取图中略有裁切。
+![图 115. Fabric Synchronization 设置——已建立配网方关系](figures/figure-115.png)
 
 **前向配网（Forward Commissioning）**
 
@@ -441,7 +437,7 @@ Fabric Synchronizing Administrator 的每个客户端生态系统（每个生态
 
 配网完成后，待配网方 Fabric Synchronizing Administrator 的 `Aggregator` 现在将可在由配网方管理的 Fabric 上访问。
 
-*图 116（Fabric Synchronization Setup - Forward Commissioning Complete）见上文 `figures/figure-115-116.png` 下半部分。*
+![图 116. Fabric Synchronization 设置——前向配网完成](figures/figure-116.png)
 
 **反向配网（Reverse Commissioning）**
 
@@ -484,5 +480,3 @@ Matter 设备的配网**必须**按以下步骤执行：
 下面的时序图总结了上述步骤中所描述的 Fabric Synchronizing Administrator 之间的交互。
 
 ![图 119. Fabric Synchronization 设置——完整流程示例（Fabric Synchronization Setup - Example Complete Flow）](figures/figure-119.png)
-
-> **译注**：原提取图 `figures/figure-119.png` 顶部边缘略有裁切。
